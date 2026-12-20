@@ -5,5 +5,5 @@ license = "MIT or Apache-2.0"
 
 [dependencies]
 num-complex = "0.4"
-tenferro-runtime = "0.14"
-tenferro-tensor = "0.14"
+tenferro-runtime = "0.15"
+tenferro-tensor = "0.15"
